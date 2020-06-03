@@ -3,8 +3,8 @@
 - We will learn at our own speed at our convenient time. 
 - We will put our best effort to complete the courses as soon as possible. 
 - We will use [ipnd](https://github.com/mrmyothet/ipnd) GitHub repository to collaborate our source code. 
-- We will use [IPND](https://github.com/users/mrmyothet/projects/1) GitHub Project to track our progress. (To do, In Progress, Done etc. )
-
+- We will use [projects](https://github.com/mrmyothet/ipnd/projects) as the milestones to track our progress. (To do, In Progress, Done etc. )
+- We will communicate by providing comments at the individual [issues](https://github.com/mrmyothet/ipnd/issues). 
 ---
 
 ### Milestones 
