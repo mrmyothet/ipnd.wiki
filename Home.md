@@ -7,8 +7,12 @@
 
 ---
 
-- [First Day on GitHub](https://lab.github.com/githubtraining/paths/first-day-on-github)
-- [First Week on GitHub](https://lab.github.com/githubtraining/paths/first-week-on-github)
+### Milestones 
+
+- Learn GitHub 
+  * [First Day on GitHub](https://lab.github.com/githubtraining/paths/first-day-on-github)
+  * [First Week on GitHub](https://lab.github.com/githubtraining/paths/first-week-on-github)
+
 - [Programming Basic with PYTHON](http://books.saturngod.net/programming_basic/)
   * [Chapter 1 :: Programming](http://books.saturngod.net/programming_basic/CH1/)
   * [Chapter 2 :: Programming](http://books.saturngod.net/programming_basic/CH2/)
@@ -20,5 +24,7 @@
   * [Chapter 8 :: Searching & Sorting](http://books.saturngod.net/programming_basic/CH8/)
   * [Chapter 9 :: Tree](http://books.saturngod.net/programming_basic/CH9/)
   * [Chapter 10:: Algorithm Analysis](http://books.saturngod.net/programming_basic/CH10/)
+
 - Code Your Own Quiz
+
 - Create a Movie Website
